@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* --- Frosted Glass & Ultra-Vibrant Theme --- */
+
+body {
+  background-color: #0f172a; /* Sophisticated futuristic slate backdrop */
+  background-image: 
+    radial-gradient(at 10% 20%, rgba(239, 68, 68, 0.15) 0px, transparent 50%),
+    radial-gradient(at 90% 10%, rgba(244, 63, 94, 0.15) 0px, transparent 50%),
+    radial-gradient(at 50% 80%, rgba(234, 179, 8, 0.08) 0px, transparent 50%),
+    radial-gradient(at 80% 90%, rgba(59, 130, 246, 0.12) 0px, transparent 50%),
+    radial-gradient(at 10% 90%, rgba(139, 92, 246, 0.1) 0px, transparent 50%);
+  position: relative;
+  overflow-x: hidden;
+  color: #f1f5f9;
+  min-height: 100vh;
+}
+
+/* Glass Navbar - Premium blur and crisp red/white boundary line */
+.glass-navbar {
+  background: rgba(15, 23, 42, 0.75) !important;
+  backdrop-filter: blur(24px) !important;
+  -webkit-backdrop-filter: blur(24px) !important;
+  border-bottom: 2px solid rgba(239, 68, 68, 0.25) !important;
+  box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Glass Card Definition - Clearly Separated & Vibrant Shadows */
+.glass-panel, .glass-card {
+  background: rgba(30, 41, 59, 0.7) !important;
+  backdrop-filter: blur(20px) !important;
+  -webkit-backdrop-filter: blur(20px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.4) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Glass Inputs with beautiful hover accents */
+.glass-input {
+  background: rgba(15, 23, 42, 0.6) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  color: #f8fafc !important;
+}
+.glass-input:focus {
+  border-color: rgba(239, 68, 68, 0.6) !important;
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.2) !important;
+}
+
+/* Color themed frosted elements - Making items clearly separated and visually unique */
+.bg-white,
+.bg-white\/95,
+.bg-white\/90,
+.bg-white\/80 {
+  background: rgba(30, 41, 59, 0.65) !important;
+  backdrop-filter: blur(20px) !important;
+  -webkit-backdrop-filter: blur(20px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #e2e8f0 !important;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Text overrides for readability in dark-glass workspace */
+.text-gray-900, .text-gray-950, .text-slate-900 {
+  color: #f8fafc !important;
+}
+.text-gray-800, .text-gray-700, .text-slate-800, .text-slate-700 {
+  color: #e2e8f0 !important;
+}
+.text-gray-600, .text-slate-600 {
+  color: #cbd5e1 !important;
+}
+.text-gray-500, .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+/* Beautiful color-coded outline cards for distinct separation of list items */
+.card-category-red {
+  border-left: 4px solid #ef4444 !important;
+  background: linear-gradient(90deg, rgba(239, 68, 68, 0.08) 0%, rgba(30, 41, 59, 0.6) 100%) !important;
+}
+.card-category-green {
+  border-left: 4px solid #10b981 !important;
+  background: linear-gradient(90deg, rgba(16, 185, 129, 0.08) 0%, rgba(30, 41, 59, 0.6) 100%) !important;
+}
+.card-category-blue {
+  border-left: 4px solid #3b82f6 !important;
+  background: linear-gradient(90deg, rgba(59, 130, 246, 0.08) 0%, rgba(30, 41, 59, 0.6) 100%) !important;
+}
+.card-category-purple {
+  border-left: 4px solid #8b5cf6 !important;
+  background: linear-gradient(90deg, rgba(139, 92, 246, 0.08) 0%, rgba(30, 41, 59, 0.6) 100%) !important;
+}
+.card-category-amber {
+  border-left: 4px solid #f59e0b !important;
+  background: linear-gradient(90deg, rgba(245, 158, 11, 0.08) 0%, rgba(30, 41, 59, 0.6) 100%) !important;
+}
+
+/* Active navigation link accent glow */
+.nav-active-glow {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.25) 0%, rgba(244, 63, 94, 0.1) 100%) !important;
+  border: 1px solid rgba(239, 68, 68, 0.4) !important;
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.25) !important;
+  color: #fff !important;
+}
+
+/* Enhancing gray badges to be high-contrast and delightful templates */
+.bg-gray-50,
+.bg-gray-100 {
+  background-color: rgba(51, 65, 85, 0.5) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.06) !important;
+  color: #e2e8f0 !important;
+}
+
+/* Hover glow effect */
+.hover-glass-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.hover-glass-card:hover {
+  background-color: rgba(51, 65, 85, 0.65) !important;
+  transform: translateY(-3px);
+  border-color: rgba(239, 68, 68, 0.45) !important;
+  box-shadow: 0 20px 40px -10px rgba(239, 68, 68, 0.2) !important;
+}
+
+/* Red glass theme accent cards */
+.danger-glass-card {
+  background: rgba(239, 68, 68, 0.1) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  border: 1px solid rgba(239, 68, 68, 0.25) !important;
+  box-shadow: 0 10px 30px -5px rgba(239, 68, 68, 0.15) !important;
+}
+
+/* Emerald green glass theme accent cards */
+.success-glass-card {
+  background: rgba(16, 185, 129, 0.1) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  border: 1px solid rgba(16, 185, 129, 0.25) !important;
+  box-shadow: 0 10px 30px -5px rgba(16, 185, 129, 0.15) !important;
+}
+
+/* Premium micro-separation headers */
+.option-divider-gradient {
+  background: linear-gradient(90deg, transparent 0%, rgba(239, 68, 68, 0.4) 50%, transparent 100%);
+  height: 1px;
+}
+
+/* Pulse animation for map nodes and alerts */
+@keyframes beacon-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.4);
+    opacity: 1;
+    box-shadow: 0 0 25px rgba(239, 68, 68, 0.6);
+  }
+}
+.beacon-dot {
+  animation: beacon-pulse 2s infinite ease-in-out;
+}
+

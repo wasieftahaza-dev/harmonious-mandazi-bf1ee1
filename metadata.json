@@ -1,0 +1,6 @@
+{
+  "name": "RoktoSetu",
+  "description": "বাংলাদেশের সর্ববৃহৎ জীবনরক্ষাকারী রক্তদাতা ও স্বেচ্ছাসেবক নেটওয়ার্ক",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
